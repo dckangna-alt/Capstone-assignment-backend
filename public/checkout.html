@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app.css"><title>Checkout - CineBuzz</title></head>
+<body>
+<header id="top"></header>
+<main class="wrap"><div class="two">
+  <div>
+    <div class="panel"><h3>Booking summary</h3><div class="mini" id="mini"></div></div>
+    <div class="panel"><h3>Choose payment method</h3>
+      <label class="pay-opt"><input type="radio" name="pm" value="UPI" checked> UPI (Google Pay, PhonePe, Paytm)</label>
+      <label class="pay-opt"><input type="radio" name="pm" value="Card"> Credit / Debit card</label>
+      <label class="pay-opt"><input type="radio" name="pm" value="Net Banking"> Net banking</label>
+      <label class="pay-opt"><input type="radio" name="pm" value="Wallet"> Wallet</label>
+      <p class="muted small">Demo only: no real payment is taken. Clicking Pay simply confirms your seats.</p>
+    </div>
+  </div>
+  <aside class="panel" style="position:sticky;top:130px"><h3>Order summary</h3><div id="lines"></div><button class="btn btn-red full" id="confirm">Pay</button><div class="err" id="err" role="alert"></div></aside>
+</div></main>
+<footer><div class="wrap">CineBuzz is a demo project. Payments are simulated and no real money is charged.</div></footer><script src="/socket.io/socket.io.js"></script><script src="js/core.js"></script>
+<script src="js/checkout.js"></script>
+</body></html>

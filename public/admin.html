@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app.css"><title>Admin - CineBuzz</title></head>
+<body>
+<header id="top"></header>
+<main class="wrap section"><div class="section-head"><h2>Admin panel</h2></div>
+<div class="stats" id="stats"></div>
+<div class="atabs"><button data-t="movies" class="on">Movies</button><button data-t="theatres">Theatres</button><button data-t="shows">Shows</button><button data-t="bookings">Bookings</button></div>
+
+<section id="t-movies">
+  <details class="panel" id="movieForm"><summary id="mfTitle">Add a movie</summary>
+    <div class="g2">
+      <div class="span"><label for="fTitle">Title</label><input id="fTitle"></div>
+      <div class="span"><label for="fDesc">Description</label><textarea id="fDesc"></textarea></div>
+      <div><label for="fGenres">Genres (comma separated)</label><input id="fGenres" placeholder="action, thriller"></div>
+      <div><label for="fLangs">Languages (comma separated)</label><input id="fLangs" placeholder="Hindi, English"></div>
+      <div><label for="fDur">Duration (minutes)</label><input id="fDur" type="number" min="20"></div>
+      <div><label for="fCert">Certificate</label><select id="fCert"><option>U</option><option selected>UA</option><option>A</option></select></div>
+      <div><label for="fRating">Rating (0 to 10)</label><input id="fRating" type="number" step="0.1" min="0" max="10" value="0"></div>
+      <div><label for="fVotes">Votes</label><input id="fVotes" type="number" min="0" value="0"></div>
+      <div><label for="fRelease">Release date</label><input id="fRelease" type="date"></div>
+      <div><label for="fStatus">Status</label><select id="fStatus"><option value="now_showing">Now showing</option><option value="coming_soon">Coming soon</option></select></div>
+      <div><label for="fCast">Cast (comma separated)</label><input id="fCast"></div>
+      <div><label for="fDirector">Director</label><input id="fDirector"></div>
+      <div class="span"><label for="fPoster">Poster image URL (optional, artwork is generated if empty)</label><input id="fPoster" placeholder="https://..."></div>
+      <div class="span"><label><input type="checkbox" id="fFeatured"> Show in the home page banner</label></div>
+    </div>
+    <button class="btn btn-red" id="saveMovie" style="margin-top:16px">Save movie</button> <button class="btn btn-ghost hidden" id="cancelEdit">Cancel edit</button>
+  </details>
+  <div class="panel" id="movieList"></div>
+</section>
+
+<section id="t-theatres" class="hidden">
+  <details class="panel"><summary>Add a theatre</summary><div class="g2">
+    <div><label for="tName">Name</label><input id="tName"></div><div><label for="tCity">City</label><select id="tCity"></select></div>
+    <div><label for="tArea">Area</label><input id="tArea"></div><div><label for="tAmen">Amenities (comma separated)</label><input id="tAmen" placeholder="Dolby Atmos, Recliners"></div>
+  </div><button class="btn btn-red" id="addTheatre" style="margin-top:16px">Add theatre</button></details>
+  <div class="panel" id="theatreList"></div>
+</section>
+
+<section id="t-shows" class="hidden">
+  <details class="panel"><summary>Add a show</summary><div class="g2">
+    <div><label for="sMovie">Movie</label><select id="sMovie"></select></div><div><label for="sTheatre">Theatre</label><select id="sTheatre"></select></div>
+    <div><label for="sStart">Date and time</label><input id="sStart" type="datetime-local"></div><div><label for="sLang">Language</label><input id="sLang" value="Hindi"></div>
+    <div><label for="sFormat">Format</label><select id="sFormat"><option>2D</option><option>3D</option><option>IMAX 2D</option><option>4DX</option></select></div><div><label for="sScreen">Screen</label><input id="sScreen" value="Audi 1"></div>
+    <div><label for="sPer">Seats per row</label><input id="sPer" type="number" min="1" max="20" value="14"></div><div></div>
+  </div>
+  <p class="muted small" style="margin:14px 0 0">Price tiers from the front row to the back (leave rows at 0 to skip a tier, total rows max 15)</p>
+  <div class="g3"><div><label for="r1">Classic rows</label><input id="r1" type="number" min="0" value="3"></div><div><label for="p1">Classic price</label><input id="p1" type="number" min="0" value="160"></div><div></div>
+  <div><label for="r2">Prime rows</label><input id="r2" type="number" min="0" value="4"></div><div><label for="p2">Prime price</label><input id="p2" type="number" min="0" value="240"></div><div></div>
+  <div><label for="r3">Recliner rows</label><input id="r3" type="number" min="0" value="2"></div><div><label for="p3">Recliner price</label><input id="p3" type="number" min="0" value="420"></div><div></div></div>
+  <button class="btn btn-red" id="addShow" style="margin-top:16px">Add show</button></details>
+  <div class="panel" id="showList"></div>
+</section>
+
+<section id="t-bookings" class="hidden"><div class="panel" id="allBookings"></div></section>
+</main>
+<footer><div class="wrap">CineBuzz is a demo project. Payments are simulated and no real money is charged.</div></footer><script src="/socket.io/socket.io.js"></script><script src="js/core.js"></script>
+<script src="js/admin.js"></script>
+</body></html>

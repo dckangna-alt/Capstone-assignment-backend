@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app.css"><title>Select seats - CineBuzz</title></head>
+<body>
+<header id="top"></header>
+<section class="seathead"><div class="wrap"><div><h1 id="hTitle">Loading</h1><div class="muted small" id="hSub"></div></div><span class="viewers" id="viewers">1 watching</span></div></section>
+<main class="wrap hall"><div class="hall-in" style="width:100%"><div class="screen">SCREEN THIS WAY</div><div id="map" class="hall-in"></div>
+<div class="legend-seats"><span><i></i>Available</span><span><i class="on"></i>Selected</span><span><i class="taken"></i>Sold</span></div></div></main>
+<div class="paybar"><div class="wrap"><div><b id="pbSeats">Select your seats</b><div class="muted small" id="pbSub"></div></div><button class="btn btn-red" id="pay" disabled>Proceed</button></div></div>
+<footer><div class="wrap">CineBuzz is a demo project. Payments are simulated and no real money is charged.</div></footer><script src="/socket.io/socket.io.js"></script><script src="js/core.js"></script>
+<script src="js/seats.js"></script>
+</body></html>

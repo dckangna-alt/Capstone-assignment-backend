@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Signing in</title></head>
+<body style="background:#0d0e12;color:#f2f3f7;font-family:system-ui;padding:40px">Signing you in...
+<script>
+  const t = new URLSearchParams(location.hash.slice(1)).get('token'); // GitHub OAuth returns here with #token=...
+  if (t) { localStorage.setItem('cb_token', t); location.replace('/index.html'); } else location.replace('/login.html?error=github');
+</script></body></html>

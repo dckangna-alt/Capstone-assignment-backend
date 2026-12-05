@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app.css"><title>Sign in - CineBuzz</title></head>
+<body>
+<div class="auth">
+  <section class="auth-art">
+    <div class="collage" id="collage"></div><div class="shade"></div>
+    <a class="brand z" href="/index.html" style="font-size:2rem">cine<span>buzz</span></a>
+    <div class="z"><h2>Your seat is waiting.</h2><p class="muted" style="max-width:34ch">Pick a movie, choose your exact seat and book in under a minute.</p></div>
+  </section>
+  <section class="auth-form">
+    <h1 id="h">Welcome back</h1><p class="muted" id="p">Sign in to book tickets.</p>
+    <div class="seg"><button id="tIn" class="on" type="button">Sign in</button><button id="tUp" type="button">Create account</button></div>
+    <div id="nameBox" class="hidden"><label for="name">Full name</label><input id="name" autocomplete="name"></div>
+    <label for="email">Email</label><input id="email" type="email" autocomplete="email">
+    <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="At least 6 characters">
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn btn-red full" id="go">Sign in</button>
+    <div id="ghBox" class="hidden"><div class="or">or</div><a class="btn full" id="gh" href="/api/auth/github">Continue with GitHub</a></div>
+    <div class="demo">User: user@cinebuzz.test / User@123<br>Admin: admin@cinebuzz.test / Admin@123</div>
+    <p class="small muted" style="margin-top:18px"><a href="/index.html" style="text-decoration:underline">Continue browsing without signing in</a></p>
+  </section>
+</div>
+<script src="js/core.js"></script><script src="js/login.js"></script>
+</body></html>

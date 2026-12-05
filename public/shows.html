@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/app.css"><title>Showtimes - CineBuzz</title></head>
+<body>
+<header id="top"></header>
+<section class="sthead"><div class="wrap"><h1 id="sTitle" style="font-size:1.6rem">Showtimes</h1><div class="tags" id="sTags"></div><div class="dates" id="dates"></div></div></section>
+<main class="wrap">
+  <div class="legend-row"><span><i style="background:var(--green)"></i>Available</span><span><i style="background:var(--orange)"></i>Filling fast</span><span><i style="background:var(--danger)"></i>Almost full</span><span><i style="background:#5a6072"></i>Sold out</span></div>
+  <div class="chips" id="sFilters" style="margin:12px 0 18px"></div>
+  <div id="theatres"></div>
+</main>
+<footer><div class="wrap">CineBuzz is a demo project. Payments are simulated and no real money is charged.</div></footer><script src="/socket.io/socket.io.js"></script><script src="js/core.js"></script>
+<script src="js/shows.js"></script>
+</body></html>
